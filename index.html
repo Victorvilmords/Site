@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumora Labs</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f9f9f9;
+            color: #333;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: #4a90e2;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header img {
+            width: 120px; /* tamanho do logo */
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 5px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffdd57;
+        }
+
+        /* Conteúdo principal */
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            color: #4a90e2;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #4a90e2;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .btn-download {
+            display: inline-block;
+            background: #ff7f50;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn-download:hover {
+            background: #e0673e;
+            transform: scale(1.05);
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background: #eee;
+            font-size: 0.9em;
+        }
+
+        /* Responsividade */
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 1.5em;
+            }
+
+            nav a {
+                margin: 0 10px;
+            }
+
+            .btn-download {
+                padding: 12px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Coloque aqui a URL do seu logo -->
+        <img src="Logo.png" alt="Logo Lumora Labs">
+        <h1>Lumora Labs</h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#app">App</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre nós</h2>
+            <p>
+                A Lumora Labs é uma empresa inovadora dedicada ao desenvolvimento de aplicativos e soluções digitais que conectam pessoas e tecnologia de forma simples e eficiente.
+            </p>
+        </section>
+
+        <section id="app">
+            <h2>Nosso App</h2>
+            <p>
+                Baixe nosso aplicativo e experimente a tecnologia Lumora Labs na palma da sua mão!
+            </p>
+            <a href="https://bicos-agora-e386cb74.base44.app/Feed" class="btn-download">Baixar App</a>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Email: contato@lumoralabs.com.br</p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Lumora Labs. Todos os direitos reservados.
+    </footer>
+</body>
+</html>
